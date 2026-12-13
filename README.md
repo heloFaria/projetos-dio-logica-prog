@@ -1,5 +1,4 @@
-# projetos-dio-logica-prog
-Projetos do curso da dio de Lógica de Programação
+# Projetos do curso da dio de Lógica de Programação
 
 # Enunciado NivelHeroi.js
 Crie uma variável para armazenar o nome e a quantidade de experiência (XP) de um herói, depois utilize uma estrutura de decisão para apresentar alguma das mensagens abaixo:  
