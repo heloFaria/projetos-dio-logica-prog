@@ -9,14 +9,16 @@ class Heroi{
     // Função usando if/else para definir o tipo de ataque baseado no tipo do Heroi 
     atacar(){
     	let tipoDeAtaque
+        // converte a entrada para minusculo para evitar erros de digitação 
+        const tipo = this.tipoDoHeroi.toLowerCase()
 
-    	if(this.tipoDoHeroi === "Mago"){
+    	if(tipo === "mago"){
         	tipoDeAtaque = "magia"
-        } else if(this.tipoDoHeroi === "Ninja"){
+        } else if(tipo === "ninja"){
         	tipoDeAtaque = "shuriken"
-        } else if(this.tipoDoHeroi === "Guerreiro"){
+        } else if(tipo === "guerreiro"){
         	tipoDeAtaque = "espada"
-        } else if(this.tipoDoHeroi === "Monge"){
+        } else if(tipo === "monge"){
         	tipoDeAtaque = "artes marciais"
         } else{
         	console.log("Tente novamente, tipo do Heroi não foi encontrado!")
@@ -38,9 +40,9 @@ let HeroiMago = new Heroi("Jose", 34, "Mago")
 //console.log(HeroiNinja, HeroiMago, HeroiGuerreiro)  
 
 // testes da função atacar()::
+HeroiNinja.atacar()
 HeroiGuerreiro.atacar()
 HeroiMago.atacar()
-HeroiNinja.atacar()
 
 // teste de erro
 //let HeroiEspadaShin = new Heroi("Valdir", 48, "Espada Shin")
