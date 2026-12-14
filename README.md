@@ -39,7 +39,7 @@ Ao final deve se exibir uma mensagem:
 
 # Enunciado ClassesHeroi.js
 
-Escrevendo as classes de um Jogo
+Escrevendo a classe Heroi de um Jogo
 
 ## Objetivo:
 
