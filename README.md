@@ -1,5 +1,8 @@
 # Projetos do curso da dio de Lógica de Programação
 
+Enunciados de cada arquivo
+
+--------------------------------------------------------
 # Enunciado NivelHeroi.js
 Crie uma variável para armazenar o nome e a quantidade de experiência (XP) de um herói, depois utilize uma estrutura de decisão para apresentar alguma das mensagens abaixo:  
 
@@ -15,6 +18,7 @@ Se XP for maior ou igual a 10.001 = Radiante
 Ao final deve se exibir uma mensagem:  
 "O Herói de nome **{nome}** está no nível de **{nivel}**"  
 
+--------------------------------------------------------
 
 # Enunciado FuncaoNivelRankeada.js
 Crie uma função que recebe como parâmetro a quantidade de vitórias e derrotas de um jogador,  
@@ -30,3 +34,34 @@ Se vitórias for maior ou igual a 101 = Imortal
 
 Ao final deve se exibir uma mensagem:  
 "O Herói tem de saldo de **{saldoVitorias}** está no nível de **{nivel}**"  
+
+--------------------------------------------------------
+
+# Enunciado ClassesHeroi.js
+
+Escrevendo as classes de um Jogo
+
+## Objetivo:
+
+Crie uma classe generica que represente um herói de uma aventura e que possua as seguintes propriedades:
+
+- nome
+- idade
+- tipo (ex: guerreiro, mago, monge, ninja )
+
+além disso, deve ter um método chamado atacar que deve atender os seguientes requisitos:
+
+- exibir a mensagem: "o {tipo} atacou usando {ataque}")
+- aonde o {tipo} deve ser concatenando o tipo que está na propriedade da classe
+- e no {ataque} deve seguir uma descrição diferente conforme o tipo, seguindo a tabela abaixo:
+
+se mago -> no ataque exibir (usou magia)
+se guerreiro -> no ataque exibir (usou espada)
+se monge -> no ataque exibir (usou artes marciais)
+se ninja -> no ataque exibir (usou shuriken)
+
+Ao final deve se exibir uma mensagem:
+
+- "o {tipo} atacou usando {ataque}"
+  ex: mago atacou usando magia
+  guerreiro atacou usando espada
